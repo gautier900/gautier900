@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Gautier Beley, développeur full stack, étudiant en BUT Informatique, recherche un stage de janvier à avril 2027">
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .disc { transform-origin: 262px 150px; animation: spin 8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .disc { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="40" y="40" width="220" height="220" rx="14"/></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="#f1faf9" stroke="#cbe6e2" stroke-width="2"/>
+
+  <!-- Vinyle qui sort de la pochette -->
+  <g class="disc">
+    <circle cx="262" cy="150" r="104" fill="#0f1f1e" stroke="#cbe6e2" stroke-width="2"/>
+    <circle cx="262" cy="150" r="88" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="2"/>
+    <circle cx="262" cy="150" r="72" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="2"/>
+    <circle cx="262" cy="150" r="56" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="2"/>
+    <path d="M262 62 A88 88 0 0 1 340 108" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="3"/>
+    <circle cx="262" cy="150" r="30" fill="#2dd4bf"/>
+    <circle cx="262" cy="150" r="5" fill="#0f1f1e"/>
+  </g>
+
+  <!-- Pochette -->
+  <g clip-path="url(#c)">
+    <rect x="40" y="40" width="220" height="220" fill="url(#g)"/>
+    <circle cx="150" cy="300" r="150" fill="#ffffff" fill-opacity=".10"/>
+    <circle cx="150" cy="300" r="115" fill="#ffffff" fill-opacity=".12"/>
+    <circle cx="150" cy="300" r="80" fill="#ffffff" fill-opacity=".16"/>
+    <circle cx="150" cy="300" r="45" fill="#ffffff" fill-opacity=".22"/>
+  </g>
+  <text x="62" y="92" fill="#ffffff" font-size="34" font-weight="800" letter-spacing="-.5">GAUTIER</text>
+  <text x="62" y="128" fill="#ffffff" font-size="34" font-weight="800" letter-spacing="-.5">BELEY</text>
+  <rect x="98" y="218" width="146" height="26" rx="13" fill="#0f1f1e" fill-opacity=".85"/>
+  <text x="171" y="235.5" fill="#ffffff" font-size="12" font-weight="700" letter-spacing="1" text-anchor="middle">BUT INFO · VOL. 3</text>
+
+  <!-- Texte -->
+  <text x="420" y="84" fill="#0a7a6e" font-size="15" font-weight="700" letter-spacing="3">PORTFOLIO · DÉVELOPPEUR FULL STACK</text>
+  <text x="418" y="146" fill="#0f1f1e" font-size="60" font-weight="800" letter-spacing="-1.5">Gautier Beley</text>
+  <text x="420" y="184" fill="#4c6361" font-size="20">Étudiant en 3ᵉ année de BUT Informatique · IUT Nord Franche-Comté</text>
+  <text x="420" y="214" fill="#0a7a6e" font-size="20" font-weight="700">Recherche un stage de 10 à 14 semaines · janvier – avril 2027</text>
+
+  <!-- Barre de lecture -->
+  <rect x="420" y="248" width="720" height="4" rx="2" fill="#cbe6e2"/>
+  <rect x="420" y="248" width="250" height="4" rx="2" fill="#14b8a6"/>
+  <circle cx="670" cy="250" r="7" fill="#14b8a6"/>
+</svg>
