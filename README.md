@@ -1,9 +1,5 @@
-<a href="https://gautier900.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Gautier Beley, développeur full stack. Étudiant en 3e année de BUT Informatique, je recherche un stage de 10 à 14 semaines, de janvier à avril 2027." src="assets/banner-light.svg" width="100%">
-  </picture>
-</a>
+<a href="https://gautier900.github.io/#gh-light-mode-only"><img alt="Gautier Beley, développeur full stack. Étudiant en 3e année de BUT Informatique, je recherche un stage de 10 à 14 semaines, de janvier à avril 2027." src="assets/banner-light.svg" width="100%"></a>
+<a href="https://gautier900.github.io/#gh-dark-mode-only"><img alt="Gautier Beley, développeur full stack. Étudiant en 3e année de BUT Informatique, je recherche un stage de 10 à 14 semaines, de janvier à avril 2027." src="assets/banner-dark.svg" width="100%"></a>
 
 <p align="center">
   <a href="https://gautier900.github.io/"><b>Portfolio</b></a>
@@ -26,9 +22,9 @@ Ce qui me motive, c'est un problème concret à résoudre : faire jouer une IA, 
 | # | Projet | Cadre | Technologies | Année |
 |:-:|---|---|---|:-:|
 | 01 | **Automatisation de tests fonctionnels**<br><sub>Des scénarios qui rejouent les gestes d'un utilisateur et signalent ce qui ne fonctionne plus. Code confidentiel.</sub> | Stage · APRR (groupe Eiffage) | C# · .NET · Selenium · Azure DevOps | 2026 |
-| 02 | [**UnderSpace**](https://github.com/gautier900/UnderSpace) · [voir le site](https://gautier900.github.io/UnderSpace/)<br><sub>Une galaxie interactive du rap underground français, avec des recommandations d'artistes.</sub> | Projet personnel | JavaScript · Three.js · Vite | 2026 |
-| 03 | **GP Explorer**<br><sub>Billetterie, boutique et gestion des stands d'un événement. J'ai développé le back-end. Dépôt privé.</sub> | Projet universitaire · équipe de 5 | Vue.js · Node.js · Express | 2026 |
-| 04 | [**FPSUnity**](https://github.com/EthanRTZ/FPSUnity)<br><sub>Un jeu de tir où il faut survivre à dix manches de zombies. J'ai codé les zombies, les manches et la difficulté.</sub> | Projet universitaire · équipe de 5 | Unity · C# | 2025 |
+| 02 | **Supervision connectée d'un centre aquatique** · SAÉ S5-S6<br><sub>Des boîtiers ESP32 mesurent en continu la qualité de l'eau des bassins, le personnel est alerté quand une valeur sort des limites, et les usagers signalent un problème par photo. J'ai développé le serveur Java qui reçoit les données des boîtiers, ainsi que des tests d'acceptation. Projet en cours, dépôt privé.</sub> | Projet universitaire · équipe de 5 | ESP32 · Java · Node.js · Vue.js · MongoDB · Docker | 2026 – 2027 |
+| 03 | [**UnderSpace**](https://github.com/gautier900/UnderSpace) · [voir le site](https://gautier900.github.io/UnderSpace/)<br><sub>Une galaxie interactive du rap underground français, avec des recommandations d'artistes.</sub> | Projet personnel | JavaScript · Three.js · Vite | 2026 |
+| 04 | **GP Explorer**<br><sub>Billetterie, boutique et gestion des stands d'un événement. J'ai développé le back-end. Dépôt privé.</sub> | Projet universitaire · équipe de 5 | Vue.js · Node.js · Express | 2026 |
 | 05 | [**PuissanceX**](https://github.com/gautier900/PuissanceX)<br><sub>Un Puissance 4 configurable, avec une intelligence artificielle comme adversaire.</sub> | Projet universitaire · équipe de 5 | Java · JavaFX · MVC | 2025 |
 
 <sub>Le contexte, mon rôle et les difficultés rencontrées sont détaillés pour chaque projet sur <a href="https://gautier900.github.io/#projets">mon portfolio</a>.</sub>
